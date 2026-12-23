@@ -10,9 +10,9 @@ permissions:
   contents: read
 
 env:
-  # Pinned to the stable v1 line; Dependabot doesn't track this, so bump it by
+  # Pinned to the stable v2 line; Dependabot doesn't track this, so bump it by
   # hand: https://github.com/betterleaks/betterleaks/releases
-  BETTERLEAKS_VERSION: "1.10.1"
+  BETTERLEAKS_VERSION: "2.0.3"
 
 jobs:
   check:
@@ -43,7 +43,7 @@ jobs:
         run: >-
           betterleaks git .
           --config .betterleaks.toml
-          --redact --verbose
+          --redact
           --no-banner --no-color
 
       # Runs only after the scan passes (GitHub's default: a failed step stops
