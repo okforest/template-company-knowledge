@@ -10,9 +10,8 @@ version it follows is `okf_version` in `okf/index.md`. People read it to
 learn the company; AI assistants use it to answer questions about it. Write
 for both.
 
-Everything outside `okf/` (this file, `README.md`, `.github/`,
-`.betterleaks.toml`) is repository setup, not knowledge. Commands below run
-from the repository root.
+Everything outside `okf/` (this file, `README.md`, `.github/`) is
+repository setup, not knowledge. Commands below run from the repository root.
 
 ## A fresh copy of the template
 

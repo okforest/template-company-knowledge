@@ -1,8 +1,7 @@
 version: 2
 updates:
   # Keeps the actions in .github/workflows/ (checkout, OKForest Validate)
-  # up to date. The Betterleaks version in ci.yaml is a plain variable,
-  # which Dependabot doesn't track: bump it by hand.
+  # up to date.
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
