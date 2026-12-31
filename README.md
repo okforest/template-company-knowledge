@@ -1,6 +1,6 @@
-# {{company_name}} Knowledge
+# Company Knowledge
 
-What {{company_name}} is and how it operates: its products, market, revenue
+What the company is and how it operates: its products, market, revenue
 operations, people, operations, technology, finance, and legal. Written for
 people joining the company and for the AI assistants that work with it.
 
@@ -25,7 +25,9 @@ npx giget gh:okforest/template-company-knowledge acme-knowledge
 
 - [ ] Replace `{{company_name}}` with your company's name, and
       `{{password_manager}}` with the password manager you use, everywhere.
-      `npx okforest validate okf` warns about each one left in a page.
+      `npx okforest validate okf` warns about each one left in a page. If you
+      used **Create a tree** in OKForest, applying the change it opens does
+      this for you.
 - [ ] Add yourself (and anyone else) in `okf/people/team/` with
       `npx okforest new Person people/team/<name>.md --root okf`.
 - [ ] Set `x-held-by` and `x-state` on each role in `okf/people/roles/`. One
